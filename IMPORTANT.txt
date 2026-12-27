@@ -1,0 +1,51 @@
+# TurboSpoof 1.0
+
+Use the original Yandex Internetometer and Ookla Speedtest buttons, meters and result fields. Check **Simulate readings** in the Chrome extension popup to see whether simulation is active. There is no on-page watermark.
+
+**Starting a test on either site uses your actual connection and can use a lot of data.** Only the local readout and speed meter change. The website can still record and share the real measurement. Test duration, completion bars, technical details, copied data, ratings and share links can reflect the real connection.
+
+## Install or update
+
+1. Open `chrome://extensions` in Chrome.
+2. If TurboSpoof is already installed from this folder, click Reload on its card. Otherwise enable Developer mode, click Load unpacked, and choose the folder containing manifest.json.
+3. Check that the card shows 1.0. Chrome may ask for access to yandex.com, yandex.ru and www.speedtest.net.
+4. Refresh open test tabs. Open TurboSpoof from Chrome’s puzzle menu and enable **Simulate readings**.
+
+## Use
+
+1. Pick a preset or enter individual values. Select the unit before entering a speed.
+2. Choose **Fixed** for exact readings or **Realistic** for variation around each target. Choose Subtle, Normal or Wild. Presets leave that choice alone.
+3. Go to [Yandex Internetometer in Russian](https://yandex.ru/internet/), [Yandex Internetometer in English](https://yandex.com/internet/) or [Ookla Speedtest](https://www.speedtest.net/). Start a new test with the site's usual button. The readings change as the site runs its stages.
+4. Open **Graphs** in the extension popup while viewing that tab for the current simulated download, upload, ping and optional Ookla jitter history. The samples stay in memory until a new test, settings change or page reload. Click **Settings** to return.
+5. Switch off **Simulate readings** to see the original numbers and meter. If you disable or remove the whole extension, reload the page.
+
+This version targets the desktop layouts. Existing shared results opened directly stay unchanged. A full page navigation, blocked test, or site redesign may prevent the local display from appearing.
+
+## Themes and graphs
+
+Use the sun or moon in the top right to switch between dark and light mode. The extension remembers your choice and shares it with its Simulator tab.
+
+Open **Graphs** to see samples from a simulated test in the current tab. Hover over a line or press Tab to focus a graph and use the arrow keys to inspect readings. Press Escape to return to the latest value.
+
+When the tab has no simulated test, **Offline preview** draws all your settings together without starting a network test. **Replay** generates another preview. Jitter appears here when enabled for Ookla.
+
+## Ookla jitter
+
+Enter **0–30,000 ms** in **Jitter** below Ping in the Chrome popup. Clear the field or click **×** to turn it off. Presets leave this choice alone. This setting only applies to Ookla.
+
+Open **Graphs** during your test to see jitter. When the current test displays a separate Jitter row, its number also changes. The three numbers next to Ping are still ping readings.
+
+In **Fixed** mode both targets stay steady. In **Realistic** mode jitter varies around the chosen value and controls how much live ping moves. Choosing **0 ms** keeps ping steady. Live ping stays within 0–30,000 ms and settles at the ping target.
+
+## Settings
+
+- Download and upload range independently from 10 kbps to 2,000 Gbps. Ping ranges from 0 to 30,000 ms.
+- Settings accept kbps, Mbps or Gbps. All speed readouts use Mbps, from 0.01 to 2000000. Ping stays in ms.
+- Both speed stages rise from zero. The original website scales stay unchanged. Above the last tick, the needle and colored line stay at the end while the readout and graphs show the full speed.
+- Yandex speeds and graph labels use one decimal point, two decimal places and no thousands separators (1300.34, 19342.23 or 100.00 Mbps). Ookla keeps its usual precision.
+- **Turbo** sets 1,000 Gbps both ways and 0 ms. **Max** doubles those speeds. **Crawl** sets 10 kbps both ways and 30,000 ms. **Wi-Fi** sets 100 Mbps down, 50 Mbps up and 18 ms.
+- **Realistic** adds gradual changes and bursts. With jitter off, final simulated values average each generated trace and zero ping stays at zero.
+
+For a demo without real traffic, open **Simulator.html** offline. The separate simulator never replaces a website's UI. The popup's Simulator link shares the extension's settings, while the HTML file opened directly keeps its own preferences.
+
+[Chrome’s installation guide](https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world#load-unpacked)
