@@ -1,4 +1,7 @@
 # TurboSpoof
+
+*THE EXTENSION WAS SUBMITTED FOR REVIEW!! (finally)*
+
 Welcome to TurboSpoof! A free chrome extension which lets you spoof the speeds and show incredible speeds!
 
 ATTENTION: this extension only shows FAKE speeds and not real ones. it does NOT improve your speeds while browsing.
