@@ -8,7 +8,7 @@ ATTENTION: this extension only shows FAKE speeds and not real ones. it does NOT 
 
 HOW TO INSTALL OLD/PREVIEWS:
 
-1. Have developer mode on. (its still not public in the chrome extension marketplace).
+1. Have developer mode on.
 
 2. Extract the ZIP
 
